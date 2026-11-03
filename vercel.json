@@ -51,15 +51,15 @@
     },
     {
       "source": "/attenly",
-      "destination": "https://attenly-ashen.vercel.app/attenly"
+      "destination": "https://attenly-pi.vercel.app/attenly"
     },
     {
       "source": "/attenly/",
-      "destination": "https://attenly-ashen.vercel.app/attenly"
+      "destination": "https://attenly-pi.vercel.app/attenly"
     },
     {
       "source": "/attenly/:path*",
-      "destination": "https://attenly-ashen.vercel.app/attenly/:path*"
+      "destination": "https://attenly-pi.vercel.app/attenly/:path*"
     },
     {
       "source": "/notes",
