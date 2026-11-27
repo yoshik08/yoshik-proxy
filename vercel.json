@@ -74,6 +74,18 @@
       "destination": "https://yoshik-notes.vercel.app/:path*"
     },
     {
+      "source": "/val",
+      "destination": "https://sexyval-val.weirdaxf.workers.dev/val"
+    },
+    {
+      "source": "/val/",
+      "destination": "https://sexyval-val.weirdaxf.workers.dev/val"
+    },
+    {
+      "source": "/val/:path*",
+      "destination": "https://sexyval-val.weirdaxf.workers.dev/val/:path*"
+    },
+    {
       "source": "/gba",
       "destination": "https://gba-beige.vercel.app/gba"
     },
