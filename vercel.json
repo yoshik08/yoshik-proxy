@@ -113,6 +113,11 @@
       "permanent": true
     },
     {
+      "source": "/val",
+      "destination": "/val/",
+      "permanent": true
+    },
+    {
       "source": "/play/",
       "destination": "/play",
       "permanent": true
