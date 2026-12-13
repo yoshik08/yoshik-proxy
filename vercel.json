@@ -50,6 +50,10 @@
       "destination": "https://personal-tau-pearl.vercel.app/play/:path*"
     },
     {
+      "source": "/_vercel/insights/:path*",
+      "destination": "https://attenly-pi.vercel.app/_vercel/insights/:path*"
+    },
+    {
       "source": "/attenly",
       "destination": "https://attenly-pi.vercel.app/attenly"
     },
