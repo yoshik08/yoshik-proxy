@@ -140,6 +140,16 @@
       "source": "/sportsphere/",
       "destination": "/sportsphere",
       "permanent": true
+    },
+    {
+      "source": "/projects/",
+      "destination": "/projects",
+      "permanent": true
+    },
+    {
+      "source": "/projects/:slug/",
+      "destination": "/projects/:slug",
+      "permanent": true
     }
   ]
 }
